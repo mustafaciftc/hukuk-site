@@ -1,0 +1,130 @@
+/* Practice Areas Section */
+.practice-areas-section {
+    padding: 110px 0px 75px 0px;
+    background: white;
+}
+
+.practice-areas-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-subtitle {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #bbbbbb;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #161616;
+    margin-bottom: 25px;
+}
+
+.section-divider {
+    width: 50px;
+    height: 3px;
+    background: #aa8d70;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+.practice-areas-grid {
+    display: grid;
+    gap: 40px;
+}
+
+.practice-areas-grid.main {
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 40px;
+}
+
+.practice-area-card {
+    padding: 50px 20px 45px;
+    border-radius: 5px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.practice-area-card.light {
+    background: white;
+    box-shadow: 0px 10px 30px rgba(10, 10, 10, 0.1);
+}
+
+.practice-area-card.dark {
+    background: #3c3e6b;
+    color: white;
+}
+
+.practice-area-icon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 25px;
+}
+
+.practice-area-icon img {
+    width: 100%;
+    height: auto;
+}
+
+.practice-area-title {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.practice-area-card.light .practice-area-title {
+    color: #161616;
+}
+
+.practice-area-card.dark .practice-area-title {
+    color: white;
+}
+
+.practice-area-description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.practice-area-card.light .practice-area-description {
+    color: #666;
+}
+
+.practice-area-card.dark .practice-area-description {
+    color: #c8caf6;
+}
+
+.practice-area-link {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.practice-area-card.light .practice-area-link {
+    color: #aa8d70;
+}
+
+.practice-area-card.dark .practice-area-link {
+    color: white;
+}
+
+.practice-area-link:hover {
+    opacity: 0.8;
+}

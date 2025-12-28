@@ -1,0 +1,162 @@
+/* Stats Section */
+.stats-section {
+    background-image: url('../images/bg-review.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 165px 0 205px;
+    position: relative;
+}
+
+.stats-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(28, 29, 48, 0.85);
+}
+
+.stats-border {
+    position: absolute;
+    top: 60px;
+    left: 60px;
+    right: 60px;
+    bottom: 60px;
+    border: 1px solid #67698d;
+}
+
+.stats-container {
+    position: relative;
+    z-index: 2;
+}
+
+.stats-header {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.video-play-button {
+    margin-bottom: 50px;
+}
+
+.video-play-button i {
+    font-size: 75px;
+    color: white;
+    opacity: 0.8;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.video-play-button i:hover {
+    opacity: 1;
+}
+
+.stats-main-title {
+    font-size: 38px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 35px;
+}
+
+.stats-description {
+    font-size: 18px;
+    color: #d3d4ee;
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    text-align: center;
+    color: white;
+}
+
+.stat-item {
+    padding: 20px;
+}
+
+.stat-number {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.stat-label {
+    font-size: 18px;
+}
+
+/* Video Modal */
+.video-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-modal-content {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+    z-index: 10000;
+}
+
+.close-video-button {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 0;
+    width: 40px;
+    height: 40px;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Stats Section Responsive */
+@media (max-width: 768px) {
+    .stats-border {
+        top: 30px;
+        left: 30px;
+        right: 30px;
+        bottom: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .stats-border {
+        top: 15px;
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+    }
+    
+    .stats-header {
+        margin-bottom: 60px;
+    }
+}

@@ -1,0 +1,887 @@
+/* Responsive Styles - MOBILE FIRST APPROACH */
+
+/* Large Desktops (1440px and up) */
+@media (min-width: 1440px) {
+    .attorna-container {
+        max-width: 1400px;
+    }
+}
+
+/* Medium Desktops (1200px - 1439px) */
+@media (max-width: 1200px) {
+    .case-studies-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .practice-areas-grid.main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-choose-us-content {
+        gap: 40px;
+    }
+
+    .contact-articles-grid {
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+    }
+
+    #attorna-mobile-menu {
+        display: none !important;
+    }
+}
+
+/* Tablets and Small Desktops (992px - 1199px) */
+@media (max-width: 992px) {
+
+    #attorna-mobile-menu {
+        display: none !important;
+    }
+
+    .why-choose-us-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .why-choose-us-text {
+        padding-right: 0;
+        text-align: center;
+    }
+
+    .contact-articles-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .case-studies-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .partners-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .hero-slider {
+        height: 700px;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .hero-text p {
+        font-size: 17px;
+    }
+
+    .section-title,
+    .why-choose-us-title,
+    .contact-form-title,
+    .box-title,
+    .recent-articles-title {
+        font-size: 28px;
+    }
+
+    .stats-main-title {
+        font-size: 34px;
+    }
+
+    .stats-border {
+        top: 40px;
+        left: 40px;
+        right: 40px;
+        bottom: 40px;
+    }
+
+    .stats-section {
+        padding: 120px 0 160px;
+    }
+
+    .footer-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Header adjustments for tablets */
+    .attorna-logo-right-text {
+        display: none;
+    }
+
+    .attorna-navigation {
+        justify-content: center;
+    }
+
+    .attorna-main-menu-right-wrap {
+        margin-left: 0;
+    }
+}
+
+
+/* Large Phones (768px - 991px) */
+@media (max-width: 768px) {
+    .case-studies-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto 40px;
+    }
+
+    .contact-info-box,
+    .recent-articles-box {
+        padding: 60px 30px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .article-item {
+        flex-direction: column;
+    }
+
+    .article-image {
+        width: 100%;
+        height: 200px;
+    }
+
+    .practice-areas-grid.main {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto 40px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .partners-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-content>div:last-child {
+        grid-column: 1;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+
+    .footer-links-grid {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .copyright-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .copyright-links a {
+        margin: 0 10px;
+        display: inline-block;
+    }
+
+    .hero-slider {
+        height: 600px;
+    }
+
+    .hero-text {
+        padding: 40px 15px;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+        line-height: 1.3;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .hero-content {
+        justify-content: center;
+    }
+
+    .section-title,
+    .why-choose-us-title,
+    .contact-form-title,
+    .box-title,
+    .recent-articles-title {
+        font-size: 26px;
+    }
+
+    .stats-main-title {
+        font-size: 30px;
+    }
+
+    .stat-number {
+        font-size: 40px;
+    }
+
+    .stat-label {
+        font-size: 16px;
+    }
+
+    .stats-border {
+        top: 30px;
+        left: 30px;
+        right: 30px;
+        bottom: 30px;
+    }
+
+    .stats-section {
+        padding: 100px 0 140px;
+    }
+
+    .contact-form-wrapper {
+        padding: 40px 25px;
+        margin-top: -100px;
+    }
+
+    .why-choose-us-section,
+    .contact-articles-section,
+    .case-studies-section,
+    .contact-form-section {
+        padding: 80px 0;
+    }
+
+    .practice-areas-section {
+        padding: 80px 0 55px;
+    }
+
+    .why-choose-us-image {
+        order: -1;
+    }
+
+    /* Top bar adjustments */
+    .attorna-top-bar-container-inner {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .attorna-top-bar-left,
+    .attorna-top-bar-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .attorna-top-bar-right-social {
+        margin-top: 10px;
+    }
+
+    /* Mobile menu improvements */
+    .attorna-mobile-header-wrap {
+        display: block;
+    }
+
+    .attorna-header-wrap {
+        display: none;
+    }
+
+    /* About section responsive */
+    .gdlr-core-pbf-wrapper {
+        margin: -50px auto 0px auto;
+    }
+
+    .gdlr-core-pbf-column.gdlr-core-column-30 {
+        width: 100%;
+        float: none;
+    }
+
+    #gdlr-core-column-1 .gdlr-core-pbf-column-content-margin {
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+
+    #gdlr-core-column-2 .gdlr-core-pbf-column-content-margin {
+        height: 300px;
+        border-radius: 5px;
+    }
+}
+
+/* Small Phones (576px - 767px) */
+@media (max-width: 576px) {
+    .hero-slider {
+        height: 500px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .hero-btn {
+        padding: 12px 20px;
+        font-size: 11px;
+    }
+
+    .section-title,
+    .why-choose-us-title,
+    .contact-form-title,
+    .box-title,
+    .recent-articles-title {
+        font-size: 24px;
+    }
+
+    .section-subtitle,
+    .why-choose-us-subtitle {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .stats-main-title {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .stats-description {
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 0 auto;
+        max-width: 90%;
+        text-align: center;
+        justify-content: center;
+        padding: 0 15px;
+        box-sizing: border-box;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+
+    .video-play-button i {
+        font-size: 60px;
+    }
+
+    .stat-number {
+        font-size: 36px;
+    }
+
+    .stat-label {
+        font-size: 15px;
+    }
+
+    .stats-border {
+        top: 20px;
+        left: 20px;
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .stats-section {
+        padding: 80px 0 120px;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px 20px;
+        margin-top: -80px;
+    }
+
+    .contact-form-title {
+        margin-bottom: 10px;
+    }
+
+    .contact-form-subtitle {
+        font-size: 15px;
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .submit-button {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .partners-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
+    .partner-logo {
+        max-width: 120px;
+    }
+
+    .practice-area-card {
+        padding: 40px 15px 35px;
+    }
+
+    .practice-area-title {
+        font-size: 19px;
+    }
+
+    .practice-area-description {
+        font-size: 15px;
+    }
+
+    .article-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .footer-description,
+    .contact-description,
+    .why-choose-us-description,
+    .why-choose-us-highlight {
+        font-size: 15px;
+    }
+
+    /* Mobile header improvements */
+    .attorna-mobile-header-container {
+        padding: 10px 15px;
+    }
+
+    .attorna-logo-inner img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .attorna-main-menu-search {
+        padding-left: 15px;
+    }
+
+    /* Search overlay responsive */
+    .attorna-search-inner {
+        width: 90%;
+    }
+
+    .attorna-search-inner input {
+        font-size: 24px;
+        padding: 10px 40px 10px 0;
+    }
+
+    .attorna-search-icons {
+        gap: 15px;
+        font-size: 18px;
+    }
+
+    /* Video modal responsive */
+    .video-modal-content {
+        width: 95%;
+    }
+
+    .close-video-button {
+        top: -30px;
+        right: -10px;
+        font-size: 24px;
+    }
+}
+
+/* Extra Small Phones (up to 575px) */
+@media (max-width: 480px) {
+    .hero-slider {
+        height: 450px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    .section-header,
+    .stats-header {
+        margin-bottom: 50px;
+    }
+
+    .section-title,
+    .why-choose-us-title,
+    .contact-form-title,
+    .box-title,
+    .recent-articles-title {
+        font-size: 22px;
+    }
+
+    .stats-main-title {
+        font-size: 26px;
+    }
+
+    .video-play-button i {
+        font-size: 50px;
+    }
+
+    .video-play-button {
+        margin-bottom: 30px;
+    }
+
+    .stat-number {
+        font-size: 32px;
+    }
+
+    .stat-label {
+        font-size: 14px;
+    }
+
+    .stats-border {
+        top: 15px;
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .stats-section {
+        padding: 70px 0 100px;
+    }
+
+    .why-choose-us-section,
+    .contact-articles-section,
+    .case-studies-section,
+    .contact-form-section {
+        padding: 60px 0;
+    }
+
+    .practice-areas-section {
+        padding: 60px 0 40px;
+    }
+
+    .contact-info-box,
+    .recent-articles-box {
+        padding: 50px 20px;
+    }
+
+    .box-divider,
+    .recent-articles-divider,
+    .section-divider {
+        margin-bottom: 30px;
+    }
+
+    .contact-phone {
+        font-size: 18px;
+    }
+
+    .contact-list {
+        margin-bottom: 30px;
+    }
+
+    .contact-list li {
+        margin-bottom: 15px;
+        padding-bottom: 15px;
+    }
+
+    .contact-icon {
+        font-size: 18px;
+        margin-right: 10px;
+    }
+
+    .contact-text {
+        font-size: 15px;
+    }
+
+    .article-title {
+        font-size: 16px;
+    }
+
+    .article-meta-item {
+        font-size: 12px;
+    }
+
+    .view-more-link {
+        font-size: 11px;
+    }
+
+    .footer-copyright {
+        padding: 20px 0;
+    }
+
+    .copyright-links a {
+        margin: 0 5px;
+        font-size: 12px;
+    }
+
+    /* Case studies grid gap fix */
+    .case-studies-grid {
+        gap: 15px;
+    }
+
+    .case-study-image {
+        height: 200px;
+    }
+
+    /* Practice areas gap fix */
+    .practice-areas-grid.main {
+        gap: 20px;
+    }
+
+    /* Form inputs */
+    .form-input,
+    .form-select,
+    .form-textarea {
+        font-size: 13px;
+    }
+
+    /* Buttons */
+    .hero-btn,
+    .submit-button,
+    .newsletter-button,
+    .why-choose-us-link,
+    .view-more-link,
+    .practice-area-link {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    /* Top bar text size */
+    .attorna-top-bar-left,
+    .attorna-top-bar-right-text {
+        font-size: 13px;
+    }
+
+    .attorna-top-bar-social-icon i {
+        font-size: 14px;
+    }
+}
+
+/* Very Small Phones (up to 375px) */
+@media (max-width: 375px) {
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .section-title,
+    .why-choose-us-title,
+    .contact-form-title,
+    .box-title,
+    .recent-articles-title {
+        font-size: 20px;
+    }
+
+    .stats-main-title {
+        font-size: 24px;
+    }
+
+    .stat-number {
+        font-size: 28px;
+    }
+
+    .footer-content {
+        padding: 0 10px 40px;
+    }
+
+    .copyright-content {
+        padding: 0 10px;
+    }
+
+    .attorna-container {
+        padding: 0 10px;
+    }
+
+    /* Reduce padding in all sections */
+    .contact-form-wrapper,
+    .contact-info-box,
+    .recent-articles-box,
+    .practice-area-card {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+/* Orientation specific fixes */
+@media (max-height: 600px) and (orientation: landscape) {
+    .hero-slider {
+        height: 400px;
+    }
+
+    .hero-text {
+        padding: 20px 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .hero-text p {
+        margin-bottom: 20px;
+    }
+
+    .stats-section {
+        padding: 80px 0;
+    }
+
+    .case-study-image {
+        height: 180px;
+    }
+}
+
+/* Print Styles */
+@media print {
+
+    .attorna-top-bar,
+    .attorna-navigation-bar-wrap,
+    .attorna-mobile-header-wrap,
+    .hero-btn,
+    .contact-form-wrapper,
+    .newsletter-form,
+    .footer-social,
+    .copyright-links {
+        display: none !important;
+    }
+
+    .hero-slider {
+        height: auto;
+        position: relative;
+    }
+
+    .hero-overlay {
+        background: transparent;
+    }
+
+    .hero-text h1 {
+        color: #000;
+    }
+
+    .hero-text p {
+        color: #333;
+    }
+
+    section {
+        page-break-inside: avoid;
+    }
+
+    .contact-form-section {
+        padding: 0;
+    }
+}
+
+.attorna-mobile-header-wrap,
+#attorna-mobile-menu,
+.mobile-menu-overlay {
+    display: none !important;
+}
+
+@media (max-width: 991px) {
+    .attorna-mobile-header-wrap {
+        display: block !important;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 99999;
+        background: #ffffff;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .attorna-header-wrap {
+        display: none !important;
+    }
+
+    #attorna-mobile-menu,
+    .mobile-menu-overlay {
+        display: block !important;
+    }
+
+    #attorna-mobile-menu {
+        position: fixed;
+        top: 0;
+        left: -320px;
+        width: 320px;
+        height: 100vh;
+        background: #1c1d30;
+        z-index: 100000;
+        transition: left 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        padding-top: 90px;
+        overflow-y: auto;
+        box-shadow: 5px 0 25px rgba(0, 0, 0, 0.2);
+    }
+
+    #attorna-mobile-menu.active {
+        left: 0;
+    }
+
+    .mobile-menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+#attorna-mobile-menu .mobile-menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    padding-left: 40px;
+    /* Sol boşluk */
+    margin-top: 120px;
+    /* Üstten boşluk - logo ve kapatma butonu için */
+}
+
+#attorna-mobile-menu .mobile-menu-list li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 0;
+}
+
+#attorna-mobile-menu .mobile-menu-list li a {
+    display: block;
+    padding: 18px 0;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+#attorna-mobile-menu .mobile-menu-list li a:hover {
+    color: #fff;
+    padding-left: 15px;
+    /* Hover'da hafif sola kayma efekti */
+}
+
+/* Kapatma butonu daha şık */
+#attorna-mobile-menu .mm-menu-close {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 22px;
+    color: #fff;
+    transition: background 0.3s;
+}
+
+#attorna-mobile-menu .mm-menu-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+}

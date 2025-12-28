@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Yağcı Hukuk - Ana Sayfa</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Core CSS Files -->
+    <link rel="stylesheet" href="./css/style-core.css">
+    <link rel="stylesheet" href="./css/attorna-style-custom.css">
+    
+    <!-- Component Styles -->
+    <link rel="stylesheet" href="./css/components/navigation.css">
+    <link rel="stylesheet" href="./css/components/hero.css">
+    <link rel="stylesheet" href="./css/components/about.css">
+    <link rel="stylesheet" href="./css/components/practice-areas.css">
+    <link rel="stylesheet" href="./css/components/stats.css">
+    <link rel="stylesheet" href="./css/components/contact.css">
+    <link rel="stylesheet" href="./css/components/case-studies.css">
+    <link rel="stylesheet" href="./css/components/why-choose-us.css">
+    <link rel="stylesheet" href="./css/components/partners.css">
+    <link rel="stylesheet" href="./css/components/contact-articles.css">
+    <link rel="stylesheet" href="./css/components/footer.css">
+    
+    <!-- Responsive Styles -->
+    <link rel="stylesheet" href="./css/responsive.css">
+    
+    <style>
+        :root {
+            --sticky-nav-height: 90px;
+        }
+        
+        /* Search Overlay */
+        #attorna-search-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.92);
+            z-index: 100000 !important;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #attorna-search-overlay.active {
+            display: flex;
+        }
+        
+        .attorna-search-inner {
+            width: 60%;
+            max-width: 700px;
+            position: relative;
+        }
+        
+        .attorna-search-inner input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+            font-size: 42px;
+            color: #fff;
+            padding: 15px 60px 15px 0;
+            outline: none;
+        }
+        
+        .attorna-search-inner input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .attorna-search-icons {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            gap: 25px;
+            font-size: 26px;
+            color: #fff;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body class="home attorna-body attorna-body-front attorna-full attorna-with-sticky-navigation">
+
+    <!-- Mobile Header -->
+    <div id="mobile-header"></div>
+
+    <div class="attorna-body-outer-wrapper">
+        <div class="attorna-body-wrapper clearfix">
+
+            <!-- Top Bar & Header -->
+            <div class="attorna-header-background-transparent">
+                <div id="top-bar"></div>
+                <header id="main-header"></header>
+            </div>
+
+            <!-- Main Content -->
+            <div class="attorna-page-wrapper" id="attorna-page-wrapper">
+
+                <!-- Hero Slider -->
+                <div id="hero-section"></div>
+
+                <!-- About Section -->
+                <div id="about-section"></div>
+
+                <!-- Practice Areas -->
+                <section id="practice-areas"></section>
+
+                <!-- Stats Section -->
+                <section id="stats-section"></section>
+
+                <!-- Contact Form -->
+                <section id="contact-form"></section>
+
+                <!-- Case Studies -->
+                <section id="case-studies"></section>
+
+                <!-- Why Choose Us -->
+                <section id="why-choose-us"></section>
+
+                <!-- Partners -->
+                <section id="partners"></section>
+
+                <!-- Contact & Articles -->
+                <section id="contact-articles"></section>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="main-footer"></footer>
+
+    <!-- Search Overlay -->
+    <div id="attorna-search-overlay">
+        <div class="attorna-search-inner">
+            <input type="text" placeholder="Ara..." />
+            <div class="attorna-search-icons">
+                <i class="fa-solid fa-magnifying-glass" id="search-submit"></i>
+                <i class="fa fa-times" id="search-close"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+
+    <script src="js/imagesloaded.min.js"></script>
+    <script src="js/masonry.min.js"></script>
+    <script src="js/mmenu.js"></script>
+
+    <!-- Component Scripts -->
+    <script src="js/components/mobile-header.js"></script>
+    <script src="js/components/top-bar.js"></script>
+    <script src="js/components/header.js"></script>
+    <script src="js/components/hero.js"></script>
+    <script src="js/components/about.js"></script>
+    <script src="js/components/practice-areas.js"></script>
+    <script src="js/components/stats.js"></script>
+    <script src="js/components/contact-form.js"></script>
+    <script src="js/components/case-studies.js"></script>
+    <script src="js/components/why-choose-us.js"></script>
+    <script src="js/components/partners.js"></script>
+    <script src="js/components/contact-articles.js"></script>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/search-overlay.js"></script>
+
+    <!-- Main Application Script -->
+    <script src="js/app.js"></script>
+</body>
+</html>

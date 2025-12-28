@@ -1,0 +1,176 @@
+.attorna-navigation-bar-wrap {
+    position: relative;
+    z-index: 99999 !important;
+}
+
+.attorna-navigation-bar-wrap.is-sticky {
+    position: fixed !important;
+    top: 0;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100vw !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 99999 !important;
+}
+
+.attorna-navigation-bar-wrap.is-sticky .attorna-navigation-background,
+.attorna-navigation-bar-wrap.is-sticky .attorna-navigation-container {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    width: 100vw !important;
+}
+
+/* Top Bar */
+.attorna-top-bar {
+    background: #ffffff;
+    position: relative;
+    z-index: 100 !important;
+}
+
+/* Header */
+.attorna-header-wrap {
+    z-index: 200 !important;
+}
+
+.attorna-header-background-transparent {
+    z-index: 200 !important;
+}
+
+/* Mobile Header */
+.attorna-mobile-header-wrap {
+    z-index: 99999 !important;
+}
+
+.attorna-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.attorna-main-menu {
+    display: flex;
+}
+
+.attorna-main-menu-right-wrap {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.attorna-main-menu-search {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    cursor: pointer;
+    padding-left: 20px;
+}
+
+.attorna-main-menu-search i {
+    line-height: 1;
+    display: block;
+}
+
+.attorna-logo-right-box-wrap {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.attorna-logo-right-box-wrap i.fa {
+    font-size: 28px;
+    min-width: 32px;
+    color: #c8a35f;
+}
+
+.attorna-logo-right-box-content-wrap {
+    display: flex;
+    flex-direction: column;
+}
+
+img:is([sizes="auto" i], [sizes^="auto," i]) {
+    contain-intrinsic-size: 3000px 1500px;
+}
+
+img.wp-smiley,
+img.emoji {
+    display: inline !important;
+    border: none !important;
+    box-shadow: none !important;
+    height: 1em !important;
+    width: 1em !important;
+    margin: 0 0.07em !important;
+    vertical-align: -0.1em !important;
+    background: none !important;
+    padding: 0 !important;
+}
+
+/* Tüm Section'lar */
+section {
+    position: relative;
+    z-index: 1 !important;
+}
+
+/* Page Wrappers */
+.attorna-page-wrapper {
+    position: relative;
+    z-index: 1 !important;
+}
+
+.attorna-body-wrapper {
+    position: relative;
+    z-index: 1 !important;
+}
+
+.attorna-body-outer-wrapper {
+    z-index: 1 !important;
+}
+
+/* About Section */
+.gdlr-core-pbf-wrapper,
+#gdlr-core-wrapper-1 {
+    position: relative;
+    z-index: 9 !important;
+}
+
+#gdlr-core-column-1,
+#gdlr-core-column-2,
+.gdlr-core-pbf-column {
+    z-index: 9 !important;
+}
+
+.gdlr-core-pbf-column-content-margin {
+    z-index: 9 !important;
+}
+
+.gdlr-core-pbf-background-wrap {
+    z-index: 1 !important;
+}
+
+/* Footer */
+footer {
+    z-index: 1 !important;
+}
+
+/* Mobile Header Display Control */
+@media (max-width: 768px) {
+    .attorna-mobile-header-wrap {
+        display: block !important;
+    }
+    
+    .attorna-header-wrap {
+        display: none !important;
+    }
+}
+
+@media (min-width: 769px) {
+    .attorna-mobile-header-wrap {
+        display: none !important;
+    }
+    
+    .attorna-header-wrap {
+        display: block !important;
+    }
+}

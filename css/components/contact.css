@@ -1,0 +1,98 @@
+/* Contact Form Section */
+.contact-form-section {
+    padding: 100px 0;
+    background: white;
+}
+
+.contact-form-wrapper {
+    background: white;
+    padding: 70px 60px;
+    border-radius: 5px;
+    box-shadow: 0 20px 28px rgba(0, 0, 0, 0.10);
+    margin-top: -140px;
+    position: relative;
+    z-index: 9;
+}
+
+.contact-form-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.contact-form-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #4d4d4d;
+    margin-bottom: 15px;
+}
+
+.contact-form-subtitle {
+    font-size: 17px;
+    color: #a0a0a0;
+}
+
+.contact-form {
+    display: grid;
+    gap: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-select {
+    background-color: white;
+    cursor: pointer;
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.submit-button {
+    background: #3c3e6b;
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.submit-button:hover {
+    background: #2a2d5a;
+}
+
+/* Contact Form Responsive */
+@media (max-width: 768px) {
+    .contact-form-wrapper {
+        margin: -80px 15px 0;
+        padding: 40px 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .contact-form-wrapper {
+        margin: -60px 10px 0;
+        padding: 30px 20px;
+    }
+}
