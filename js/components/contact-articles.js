@@ -7,7 +7,7 @@ document.getElementById('contact-articles').innerHTML = `
                 <div class="contact-info-box">
                     <h3 class="box-title">İletişim Bilgileri</h3>
                     <div class="box-divider"></div>
-                    <div class="contact-phone">Hemen Ara: (1)2345-2355-23</div>
+                    <div class="contact-phone">Hemen Ara: +90 553 341 95 09</div>
                     <ul class="contact-list">
                         <li>
                             <i class="fa fa-envelope-o contact-icon"></i>
@@ -19,13 +19,12 @@ document.getElementById('contact-articles').innerHTML = `
                         </li>
                         <li>
                             <i class="fa fa-map-marker contact-icon"></i>
-                            <span class="contact-text">12. Wall Street NY CV564 Amerika Birleşik
-                                Devletleri</span>
+                            <span class="contact-text">Anafartalar Mah.<br>Ergen Cd. No:18/4<br>Şehzadeler / Manisa</span>
                         </li>
                     </ul>
                     <p class="contact-description">
-                        Dağların ötesinde, Vokalia ve Consonantia ülkelerinin ötesinde, kör metinler orada
-                        yaşıyor.
+                        En son haberlerimizden ve hukuki ipuçlarından haberdar olun. Bültenimize abone
+                        olun.
                     </p>
                     <form class="newsletter-form">
                         <input type="email" placeholder="E-posta Adresiniz" class="newsletter-input"

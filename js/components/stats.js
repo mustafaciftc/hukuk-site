@@ -37,7 +37,7 @@ document.getElementById('stats-section').innerHTML = `
         </div>
 
         <!-- Video Modal -->
-        <div id="videoModal" class="video-modal">
+        <div id="videoModal" class="video-modal" style="margin-top: 20px;">
             <div class="video-modal-content">
                 <button id="closeButton" class="close-video-button">×</button>
                 <div class="video-wrapper">

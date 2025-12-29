@@ -6,7 +6,7 @@ document.getElementById('main-footer').innerHTML = `
                 <div>
                     <img src="images/logo.png" alt="Yağcı Hukuk" class="footer-logo" style="width: 80px; height: 80px;">
                     <p class="footer-description">
-                        Sabahleyin, Gregor Samsa rahatsız edici rüyalardan uyandı, yatağında böceğe dönüştüğünü gördü.
+                    Hukuki haklarınızı korumak ve adaletin tecellisi için profesyonel destek sunuyoruz.                   
                     </p>
                     <div class="footer-social">
                         <a href="#">
@@ -28,20 +28,20 @@ document.getElementById('main-footer').innerHTML = `
                 </div>
 
                 <div>
-                    <h3>İletişim Bilgileri</h3>
+                    <h3 style="color: #fff;">İletişim Bilgileri</h3>
                     <p>
-                        Kutu 3233<br>
-                        1810 Kings Way<br>
-                        King Street, 5th Avenue, Manisa
+                        Anafartalar Mah.<br>
+                        Ergen Cd. No:18/4<br>
+                        Şehzadeler / Manisa
                     </p>
                     <div class="footer-contact-info">
-                        <a href="tel:+902361234567">+90 (236) 123 45 67</a>
+                        <a href="tel:+90 553 341 95 09">+90 (236) 123 45 67</a>
                         <a href="mailto:info@yagcihukuk.com">info@yagcihukuk.com</a>
                     </div>
                 </div>
 
                 <div style="grid-column: span 2;">
-                    <h3>Uygulama Alanları</h3>
+                    <h3 style="color: #fff;">Uygulama Alanları</h3>
                     <div class="footer-links-grid">
                         <ul class="footer-links-list">
                             <li><a href="#">Aile İçi Şiddet</a></li>

@@ -49,6 +49,9 @@ document.getElementById('main-header').innerHTML = `
                     <div class="attorna-main-menu" id="attorna-main-menu">
                         <ul class="sf-menu">
                             <li class="menu-item">
+                                <a href="/">Ana Sayfa</a>
+                            </li>
+                            <li class="menu-item">
                                 <a href="hakkinda.html">Hakkımızda</a>
                             </li>
                             <li class="menu-item">
